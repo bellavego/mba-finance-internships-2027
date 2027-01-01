@@ -18,15 +18,9 @@ Jump to: [Investment banking (38)](#investment-banking-38) · [Private equity, c
 
 **Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc)
 
-A few take master's or PhD students too; read each posting for who can apply.
-
-**61 open postings from 29 employers on our board** (56 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Piper Sandler (9), Citigroup (5), Goldman Sachs (5), Barclays (3), Neuberger Berman (3), PJT Partners (3). 40 postings state pay.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/mba-finance-internships-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+A few take master's or PhD students too; read each posting for who can apply.
 
 ## Investment banking (38)
 
@@ -110,6 +104,14 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Role | Location | Link |
 |---|---|---|
 | 2027 / Americas / Wealth Management, Tax and Trust Services / Summer Associate | Wilmington, DE | [Opens Jan 3](https://www.bellavego.com/internships/2027-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=233e088&utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.locked-trial) |
+
+## This list in numbers
+
+**61 open postings from 29 employers on our board** (56 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Piper Sandler (9), Citigroup (5), Goldman Sachs (5), Barclays (3), Neuberger Berman (3), PJT Partners (3). 40 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/mba-finance-internships-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
