@@ -109,7 +109,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 
 | Role | Location | Link |
 |---|---|---|
-| 2027 / Americas / Wilmington, DE / Wealth Management, Tax and Trust Services / Summer Associate | Wilmington, DE | [Opens Jan 3](https://www.bellavego.com/internships/2027-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=233e088&utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.locked-trial) |
+| 2027 / Americas / Wealth Management, Tax and Trust Services / Summer Associate | Wilmington, DE | [Opens Jan 3](https://www.bellavego.com/internships/2027-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=233e088&utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.locked-trial) |
 
 ## How to read this list
 
