@@ -4,7 +4,7 @@ Summer 2027 summer associate programs and MBA internships still open in investme
 
 **55 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/mba-internships-2027?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.top-account).** Free account with Google, no card. You need it to apply.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.top-account).** Free account with Google, no card. You need it to apply, and it shows the newest role here now ([title](#new-in-the-last-3-days-1)).
 
 **Newest free jobs**
 
@@ -14,13 +14,13 @@ Summer 2027 summer associate programs and MBA internships still open in investme
 - [2027 Summer Associate - Strategic Advisory (New York)](https://www.bellavego.com/jobs/pjt-partners-2027-summer-associate-strategic-advisory-new-york-d511e4e?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.top-free) · PJT Partners · New York, NY · $225K yearly rate · posted Dec 11
 - [2027 Summer Associate - Real Estate Portfolio Management (Insights & Reporting)](https://www.bellavego.com/jobs/blackstone-2027-summer-associate-real-estate-portfolio-management-insights-report-9a0878d?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.top-free) · Blackstone · New York, NY · $160K yearly rate · posted Dec 11
 
-Jump to: [Investment banking (38)](#investment-banking-38) · [Private equity, credit and venture (6)](#private-equity-credit-and-venture-6) · [Asset management and equity research (10)](#asset-management-and-equity-research-10) · [Real estate (1)](#real-estate-1)
+Jump to: [Investment banking (38)](#investment-banking-38) · [Private equity, credit and venture (6)](#private-equity-credit-and-venture-6) · [Asset management and equity research (10)](#asset-management-and-equity-research-10) · [Real estate (1)](#real-estate-1) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc)
 
 A few take master's or PhD students too; read each posting for who can apply.
 
-**60 open postings from 29 employers on our board** (55 different jobs; some are posted once per office).
+**61 open postings from 29 employers on our board** (56 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Piper Sandler (9), Citigroup (5), Goldman Sachs (5), Barclays (3), Neuberger Berman (3), PJT Partners (3). 40 postings state pay.
 
@@ -102,6 +102,14 @@ A few take master's or PhD students too; read each posting for who can apply.
 | Employer | Role | Location | Pay per year | Posted | Link |
 |---|---|---|---|---|---|
 | [Blackstone](https://www.bellavego.com/firms/blackstone?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.firm) | [2027 Summer Associate - Real Estate Portfolio Management (Insights & Reporting)](https://www.bellavego.com/jobs/blackstone-2027-summer-associate-real-estate-portfolio-management-insights-report-9a0878d?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.role) | New York, NY | $160K | Dec 11 | [Apply](https://www.bellavego.com/jobs/blackstone-2027-summer-associate-real-estate-portfolio-management-insights-report-9a0878d?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.apply) |
+
+## New in the last 3 days (1)
+
+These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
+
+| Role | Location | Link |
+|---|---|---|
+| 2027 / Americas / Wilmington, DE / Wealth Management, Tax and Trust Services / Summer Associate | Wilmington, DE | [Opens Jan 3](https://www.bellavego.com/internships/2027-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=233e088&utm_source=github&utm_medium=list&utm_campaign=mba-finance-internships-2027&utm_content=mba-finance-internships-2027.locked-trial) |
 
 ## How to read this list
 
